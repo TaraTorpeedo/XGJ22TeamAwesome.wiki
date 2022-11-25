@@ -13,13 +13,13 @@ Game jam programmer trying to code and drink coffee, but merge conflicts, bugs a
 Perform small tasks (press Space, click object etc.)
 Perform QTEs (rage events)
 
-### Tasks:
+### Tasks
 * Type code
 * Use IntelliCode
 * Drink coffee
 * Commit changes
 
-### Events:
+### Events
 * Merge conflict
 * Null Reference Exception
 * Spill coffee
